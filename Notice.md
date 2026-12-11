@@ -1,4 +1,4 @@
-# NOTICE — Limbo-Emulator-Microsoft
+# Limbo-Emulator-Microsoft
 
 Limbo-Emulator-Microsoft 是基于原始 Limbo Emulator 项目制作的非官方二次修改版本，不是 Limbo Emulator 官方版本，也不代表原作者、原维护者或贡献者的立场。
 
